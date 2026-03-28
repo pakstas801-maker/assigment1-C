@@ -1,0 +1,8 @@
+.vs/ 
+out/ 
+bin/ 
+obj/ 
+echo .vs/ > .gitignore
+echo out/ >> .gitignore
+echo bin/ >> .gitignore
+echo obj/ >> .gitignore

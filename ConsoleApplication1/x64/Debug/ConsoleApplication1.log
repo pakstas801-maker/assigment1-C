@@ -1,0 +1,3 @@
+﻿  New Item.cpp
+C:\Users\HP\source\repos\ConsoleApplication1\ConsoleApplication1\New Item.cpp(108,32): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+  ConsoleApplication1.vcxproj -> C:\Users\HP\source\repos\ConsoleApplication1\x64\Debug\ConsoleApplication1.exe
